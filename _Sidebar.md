@@ -5,7 +5,7 @@
 - Vanilla gear items
 - Modded gear items
 - Values for ModComponent
-- Console commands
+- [Console commandsx 🔗](https://the-long-dark-modding.fandom.com/wiki/Console_commands#Usage)
 
 ### Genaral info:
 - [MelonLoader launch parameters 🔗](https://github.com/LavaGang/MelonLoader#launch-options)
