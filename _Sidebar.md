@@ -4,6 +4,7 @@
 - [Scenes](Scene-list)
 - Vanilla gear items
 - Modded gear items
+- Values for ModComponent
 
 ### Genaral info:
 - [MelonLoader launch parameters 🔗](https://github.com/LavaGang/MelonLoader#launch-options)
