@@ -64,5 +64,17 @@ Console Name | Ingame Name
 `GEAR_VodkaBottle` | Vodka Bottle
 `GEAR_WhiskyFlask` | Hip Flask
 
+## Wooden Statues
+Console Name | Ingame Name
+--- | ---
+`GEAR_wolftoy` | Wolf toy
+`GEAR_wolftoylarge` | Large Wolf toy
+`GEAR_beartoy` | Bear toy
+`GEAR_beartoylarge` | Large bear toy
+`GEAR_moosetoy` | Moose toy
+`GEAR_moosetoylarge` | Large moose toy
+`GEAR_stagtoy` | Deer toy
+`GEAR_stagtoylarge` | Large deer toy
+
 
 
