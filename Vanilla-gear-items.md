@@ -1,4 +1,4 @@
-## Clothes
+# Clothes
 ### Head
 Console Name | Ingame Name
 --- | ---
@@ -92,7 +92,7 @@ Console Name | Ingame Name
 `GEAR_BasicBoots` | Trail Boots
 `GEAR_WorkBoots` | Work Boots
 
-## Tools
+# Tools
 ### Worn
 Console Name | Ingame Name
 --- | ---
@@ -103,4 +103,4 @@ Console Name | Ingame Name
 `GEAR_EarMuffs` | Wool Ear Wrap
 `GEAR_BallisticVest` | Ballistic Vest
 
-## Food
+# Food
