@@ -7,6 +7,10 @@
    - [Tools](Vanilla-gear-items#Tools)
    - [Food](Vanilla-gear-items#Food)
 - [Modded gear items](Modded-gear-items)
+   - [Foods by 'Calorie Waltz'](Modded-gear-items#foods-by-calorie-waltz)
+   - [Northfolk Clothing Pack](Modded-gear-items#northfolk-clothing-pack)
+   - [Food Pack By Thekillergreece](Modded-gear-items#food-pack-by-thekillergreece)
+   - [Wooden Statues](Modded-gear-items#wooden-statues)
 - Values for ModComponent
 - [Console commands 🔗](https://the-long-dark-modding.fandom.com/wiki/Console_commands#Usage)
 
