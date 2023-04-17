@@ -1,4 +1,31 @@
 ## [Foods by 'Calorie Waltz'](https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/wiki)
+Console Name | Ingame Name
+--- | ---
+`GEAR_applesaucePryanik` | Pryanik with Applesauce Filling
+`GEAR_bananaChips` | Banana Chips
+`GEAR_crabSnack` | Crab Wheat Chips
+`GEAR_figConfiture` | Fig Confiture
+`GEAR_glintwein` | Mulled Wine Kit
+`GEAR_glintweinCup` | Mulled Wine Glass
+`GEAR_honeyNuts` | Nuts in Honey
+`GEAR_hotSpringSoda` | Hot Spring Soda
+`GEAR_icecreamCup` | Icecream in a Wafer Cup
+`GEAR_jubileeCookies` | Ginger Cookies
+`GEAR_kvass` | Kvass
+`GEAR_lecso` | Lecsó
+`GEAR_marinaraMackerel` | Mackerel in Marinara Sauce
+`GEAR_mysteryCake` | Assorted Wafers
+`GEAR_nannasOats` | Nanna's Oats
+`GEAR_nordShoreChocolate` | Dark Chocolate with Salt and Caramel
+`GEAR_oatsBowl` | Oatmeal
+`GEAR_pinenutBrittle` | Pine Nut Brittle Candy
+`GEAR_roastedAlmonds` | Roasted Almonds
+`GEAR_solitudeCider` | Solitude Cider
+`GEAR_strawberryPlombir` | Wild Strawberry Plombir
+`GEAR_tunaPate` | Tuna Pate
+`GEAR_hematogen` | Hematogen
+`GEAR_latteDrops` | Latte Drops
+
 
 ## Northfolk Clothing Pack
 Console Name | Ingame Name
