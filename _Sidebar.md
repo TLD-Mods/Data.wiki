@@ -4,6 +4,9 @@
 - [Scenes](Scene-list)
 - Vanilla gear items
 - [Modded gear items](Modded-gear-items)
+   - [Clothes](Modded-gear-items#Clothes)
+   - [Tools](Modded-gear-items#Tools)
+   - [Food](Modded-gear-items#Food)
 - Values for ModComponent
 - [Console commands 🔗](https://the-long-dark-modding.fandom.com/wiki/Console_commands#Usage)
 
