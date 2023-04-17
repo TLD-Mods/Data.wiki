@@ -5,6 +5,7 @@
 - Vanilla gear items
 - Modded gear items
 - Values for ModComponent
+- Console commands
 
 ### Genaral info:
 - [MelonLoader launch parameters 🔗](https://github.com/LavaGang/MelonLoader#launch-options)
