@@ -3,7 +3,7 @@
 ### Lists:
 - [Scenes](Scene-list)
 - Vanilla gear items
-- Modded gear items
+- [Modded gear items](Modded-gear-items)
 - Values for ModComponent
 - [Console commands 🔗](https://the-long-dark-modding.fandom.com/wiki/Console_commands#Usage)
 
