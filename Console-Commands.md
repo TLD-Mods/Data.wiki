@@ -12,3 +12,5 @@
 | `gear_search` | \<string\> | List gear items that contain string | gear_search boots |
 
 ## Everything else
+| Command | Arguments | Description | Example |
+| --- | --- | --- | --- |
