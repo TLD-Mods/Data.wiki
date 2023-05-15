@@ -13,6 +13,7 @@
    - [Wooden Statues](Modded-gear-items#wooden-statues)
 - Values for ModComponent
 - [Console commands 🔗](https://the-long-dark-modding.fandom.com/wiki/Console_commands#Usage)
+- [Console commands NEW](Console-Commands)
 
 ### Genaral info:
 - [MelonLoader launch parameters 🔗](https://github.com/LavaGang/MelonLoader#launch-options)
