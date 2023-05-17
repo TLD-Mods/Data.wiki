@@ -15,7 +15,7 @@
 - [Console commands 🔗](https://the-long-dark-modding.fandom.com/wiki/Console_commands#Usage)
 - [Console commands NEW](Console-Commands)
 
-### Genaral info:
+### General info:
 - [MelonLoader launch parameters 🔗](https://github.com/LavaGang/MelonLoader#launch-options)
 
 ### Mods data:
