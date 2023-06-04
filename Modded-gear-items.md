@@ -76,5 +76,52 @@ Console Name | Ingame Name
 `GEAR_stagtoy` | Deer toy
 `GEAR_stagtoylarge` | Large deer toy
 
+## Indoors Greenery 
+Console Name | Ingame Name
+--- | ---
+`GEAR_blueberries` | Blueberries
+`GEAR_berrysoap` | Soapberries
+`GEAR_herbleavesharvested` | Herb Leaves
+`GEAR_herleavesdried` | Herb Leaves (Dried)
+`GEAR_planterblueberries1` | Blueberry Planter (Grown)
+`GEAR_plantercattailbig1` | Cat Tail Planter (Pot)(Grown)
+`GEAR_plantercattailsmall1` | Cat Tail Planter (Can)(Grown)
+`GEAR_planterherbs1` | Herb Planter (Grown)
+`GEAR_planteroldmanbig1` | Lichen Planter (Pot)(Grown)
+`GEAR_planterreishibig1` | Reishi Planter (Pot)(Grown)
+`GEAR_planterrosehipbig1` | Rose Hip Planter (Pot)(Grown)
+`GEAR_planterrosehipbig1` | Rose Hip Planter (Pot)(Grown)
+`GEAR_planterrosehipsmall1` | Rose Hip Planter (Can)(Grown)
+`GEAR_plantersoapberries1` | Soapberry Planter (Grown)
+`GEAR_seedsblue` | Blueberry Seeds
+`GEAR_seedssoap` | Soapberry Seeds
+`GEAR_seedsherbs` | Herb Seeds
+`GEAR_distilledwater` | Distilled Water
+`GEAR_plantwater` | "Rain Drops"
+`GEAR_carbonfilter` | Charcoal Filter
+`GEAR_electronicparts` | Electronic Parts
+`GEAR_gardeningmesh` | Mesh
+`GEAR_humidkit` | Humid Kit
+`GEAR_metalboxforge` | Metal Box
+`GEAR_plantersmall` | Can Planter
+`GEAR_planterbig` | Pot Planter
+`GEAR_planterhumid` | Humid Planter
+`GEAR_plantnutrients` | Plant Nutrients
+`GEAR_plantnutrientscrafted` | Plant Nutrients (Crafted)
+`GEAR_herbalteahomemade` | Homemade Tea
+`GEAR_jamblueberry` | Blueberry Jam
+`GEAR_jamsoapberry` | Soapberry Jam
+`GEAR_preparedblueberries` | Prepared Blueberries
+`GEAR_preparedsoapberries` | Prepared Soapberries
+
+
+
+
+
+
+
+
+
+
 
 
