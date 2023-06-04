@@ -76,7 +76,7 @@ Console Name | Ingame Name
 `GEAR_stagtoy` | Deer toy
 `GEAR_stagtoylarge` | Large deer toy
 
-## Indoors Greenery 
+## [Indoors Greenery](https://github.com/Jods-Its/Jods-Indoors-Greenery) 
 Console Name | Ingame Name
 --- | ---
 `GEAR_blueberries` | Blueberries
