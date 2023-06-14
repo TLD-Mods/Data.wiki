@@ -90,7 +90,6 @@ Console Name | Ingame Name
 `GEAR_planteroldmanbig1` | Lichen Planter (Pot)(Grown)
 `GEAR_planterreishibig1` | Reishi Planter (Pot)(Grown)
 `GEAR_planterrosehipbig1` | Rose Hip Planter (Pot)(Grown)
-`GEAR_planterrosehipbig1` | Rose Hip Planter (Pot)(Grown)
 `GEAR_planterrosehipsmall1` | Rose Hip Planter (Can)(Grown)
 `GEAR_plantersoapberries1` | Soapberry Planter (Grown)
 `GEAR_seedsblue` | Blueberry Seeds
