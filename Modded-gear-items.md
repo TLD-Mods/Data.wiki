@@ -63,6 +63,8 @@ Console Name | Ingame Name
 `GEAR_SPAM` | SPAM
 `GEAR_VodkaBottle` | Vodka Bottle
 `GEAR_WhiskyFlask` | Hip Flask
+`GEAR_FlourBag` | Flour Bag
+`GEAR_Jalapeno` | Can of Jalapeno
 
 ## Wooden Statues
 Console Name | Ingame Name
