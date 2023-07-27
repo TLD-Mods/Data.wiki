@@ -115,14 +115,24 @@ Console Name | Ingame Name
 `GEAR_preparedblueberries` | Prepared Blueberries
 `GEAR_preparedsoapberries` | Prepared Soapberries
 
-
-
-
-
-
-
-
-
-
-
-
+## [Camping Tools](https://github.com/Jods-Its/Jods-Camping-Tools) 
+Console Name | Ingame Name
+--- | ---
+`GEAR_JeremiahKnife` | Jeremiah's Knife
+`GEAR_KnifeScrapMetal` | Scrap Metal Shard
+`GEAR_Book1011` | Survival 101 vol.1
+`GEAR_Book1012` | Survival 101 vol.2
+`GEAR_Book1013` | Survival 101 vol.3
+`GEAR_Book1014` | Survival 101 vol.4
+`GEAR_Book1015` | Survival 101 vol.5
+`GEAR_Book1016` | Survival 101 vol.6
+`GEAR_MapBI` | Bleak Inlet Map
+`GEAR_MapCH` | Coastal Highway Map
+`GEAR_MapML` | Mystery Lake Map
+`GEAR_MapMT` | Milton Map
+`GEAR_MapPV` | Pleasant Valley Map
+`GEAR_MetalLighter` | Lighter
+`GEAR_SatchelM` | Ranger Satchel
+`GEAR_TanningRack` | Tanning Rack
+`GEAR_Tent` | Tarp Tent
+`GEAR_TentBear` | Hunter's Tent
