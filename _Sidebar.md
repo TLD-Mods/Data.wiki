@@ -16,7 +16,7 @@
 - [Console commands 🔗](https://the-long-dark-modding.fandom.com/wiki/Console_commands#Usage)
 - [Console commands NEW](Console-Commands)
 - [Icon names](Icon-names)
-- [Decoration Ids](Decoration-IDs)
+- [Decoration IDs](Decoration-IDs)
 
 
 ### General info:
