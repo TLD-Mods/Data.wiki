@@ -5,6 +5,8 @@
 Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzEiVFerMlqj5HHHKfCOpOhI7amdcaUjY/edit?usp=sharing), courtesy of moosemeat
 
 # Containers
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -71,6 +73,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 880 | CONTAINER_MetalLockerC         |     |                                  |
 
 # Interactive
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -113,6 +117,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 829 | INTERACTIVE_MountainSodaFridge     |     |                                |
 
 # Beds
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -127,6 +133,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 867 | OBJ_WhalingShipBedMattress_Prefab |     |                         |
 
 # Tables
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -170,6 +178,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 750 | OBJ_TableWoodG_Prefab              |     |                                  |
 
 # Chairs
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -214,6 +224,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 807 | Obj_BenchC_Prefab               |     |                                   |
 
 # Shelves
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -258,6 +270,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 803 | OBJ_WoodShelfF_Prefab         |     |                           |
 
 # Rugs
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -291,6 +305,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 656 | OBJ_RugY_Prefab       |     |                      |
 
 # Curtains
+> [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -326,6 +342,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 891 | OBJ_ShowerCurtainC_Prefab    |   |   |
 
 # Kitchen
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -367,6 +385,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 887 | OBJ_CuttingBoardB_Prefab        |   |   |
 
 # Tech
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -396,6 +416,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 783 | OBJ_WallPhoneB_Prefab         |   |   |
 
 # Pictures
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -514,6 +536,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 911 | OBJ_PictureFrameL2_Prefab             |     |                            |
 
 # Signs
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -661,6 +685,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 902 | OBJ_PictureFrameWelcomeSign_Prefab        |   |   |
 
 # Books
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -674,6 +700,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 150 | OBJ_BookF_Prefab     |   |   |
 
 # Lighting
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -702,6 +730,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 931 | OBJ_LightChristmas_C_Prefab            |   |   |
 
 # Store
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -723,6 +753,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 929 | OBJ_CashRegisterDrawer_Prefab        |   |   |
 
 # Boxes
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -743,6 +775,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 860 | OBJ_BoxCrateA_Prefab         |   |   |
 
 # Industrial
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -797,6 +831,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 885 | OBJ_HandCartA_Prefab              |   |   |
 
 # Misc wood stuff
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -825,6 +861,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 
 
 # Misc metal stuff
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -860,6 +898,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 
 
 # Animals
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -892,6 +932,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 934 | OBJ_StagSkullMount_C_Prefab        |   |   |
 
 # Corpses
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
@@ -915,6 +957,8 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 925 | CORPSE_Story_Farmer              |   |   |
 
 # Misc
+>  [Containers](Decoration-IDs#containers) | [Interactive](Decoration-IDs#interactive) | [Beds](Decoration-IDs#beds) | [Tables](Decoration-IDs#tables) | [Chairs](Decoration-IDs#chairs) | [Shelves](Decoration-IDs#shelves) | [Rugs](Decoration-IDs#rugs) | [Curtains](Decoration-IDs#curtains) | [Kitchen](Decoration-IDs#kitchen) | [Tech](Decoration-IDs#tech) | [Pictures](Decoration-IDs#pictures) | [Signs](Decoration-IDs#signs) | [Books](Decoration-IDs#books) | [Lighting](Decoration-IDs#lighting) | [Store](Decoration-IDs#store) | [Boxes](Decoration-IDs#boxes) | [Industrial](Decoration-IDs#industrial) | [Misc wood](Decoration-IDs#misc-wood-stuff) | [Misc metal](Decoration-IDs#misc-metal-stuff) | [Animals](Decoration-IDs#animals) | [Corpses](Decoration-IDs#corpses) | [Misc](Decoration-IDs#misc)
+
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
