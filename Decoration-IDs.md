@@ -2,6 +2,9 @@
 
 `debug_decoration_item <ID>` spawns a decoration item by given ID in front of you
 
+## Example
+`debug_decoration_item 825` will spawn a Rustic Storage Box in front of you
+
 Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzEiVFerMlqj5HHHKfCOpOhI7amdcaUjY/edit?usp=sharing), courtesy of moosemeat
 
 # Containers
