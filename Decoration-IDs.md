@@ -797,6 +797,7 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 168 | OBJ_BuildingDebrisEBurnt_Prefab   |   |   |
 | 169 | OBJ_BuildingDebrisFBurnt_Prefab   |   |   |
 | 170 | OBJ_BuildingDebrisGBurnt_Prefab   |   |   |
+| 171 | OBJ_BuildingDebrisHBurnt_Prefab   |   |   |
 | 228 | OBJ_CompressorTank_A_Prefab       |   |   |
 | 229 | OBJ_CompressorTank_B_Prefab       |   |   |
 | 491 | OBJ_PaintBrush_Prefab             |   |   |
