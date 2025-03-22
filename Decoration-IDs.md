@@ -145,7 +145,7 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 226 | OBJ_CoffeeTableB_Prefab            | 840 | OBJ_Rustic_Table_Round_A_Prefab  |
 | 239 | OBJ_CounterCorner_Prefab           | 841 | OBJ_Rustic_Table_Square_A_Prefab |
 | 240 | OBJ_CounterLong_Prefab             | 842 | OBJ_Rustic_Coffee_Table_A_Prefab |
-| 245 | OBJ_CounterShort_Prefab            |     |                                  |
+| 245 | OBJ_CounterShort_Prefab            | 937 | OBJ_Rustic_Table_Coffee_B_Prefab |
 | 296 | OBJ_DiningRoomTableA2_Prefab       |     |                                  |
 | 297 | OBJ_DiningRoomTableA_Prefab        |     |                                  |
 | 298 | OBJ_DiningRoomTableB2_Cloth_Prefab |     |                                  |
@@ -428,7 +428,7 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 | 120 | OBJ_Blackboard_Stand_A                | 838 | OBJ_FramedJersey_A_Prefab  |
 | 172 | OBJ_BulletinBoardA_Prefab             | 857 | OBJ_Wood_Wall_Art_A_Prefab |
 | 173 | OBJ_BulletinBoardB_Prefab             | 858 | OBJ_Wood_Wall_Art_B_Prefab |
-| 174 | OBJ_BulletinBoardC_Prefab             |     |                            |
+| 174 | OBJ_BulletinBoardC_Prefab             | 938 | OBJ_Wood_Wall_Art_C_Prefab |
 | 175 | OBJ_BulletinBoardD_Prefab             |     |                            |
 | 181 | OBJ_CalendarDeco_Prefab               |     |                            |
 | 182 | OBJ_CalendarDecoB_Prefab              |     |                            |
@@ -907,10 +907,10 @@ Handy sorted [spreadsheet](https://docs.google.com/spreadsheets/d/1_XxnYfe7RFmzE
 **ID**| **Prefab name**                |**ID**| **Craftable prefab name**       |
 |:---:|:-------------------------------|:---:|:---------------------------------|
 |||||
-| 113 | OBJ_BassMount_Prefab               |   |   |
-| 138 | OBJ_BonesBearSkullA_Prefab         |   |   |
-| 139 | OBJ_BonesBearSkullB_Prefab         |   |   |
-| 140 | OBJ_BoneStagSkullA_Prefab          |   |   |
+| 113 | OBJ_BassMount_Prefab               | 935 | OBJ_Wood_Statue_Deer_Prefab |
+| 138 | OBJ_BonesBearSkullA_Prefab         | 936 | OBJ_Wood_Statue_Rabbit_Prefab |
+| 139 | OBJ_BonesBearSkullB_Prefab         | 939 | OBJ_Wood_Statue_Ptarmigan_Prefab |
+| 140 | OBJ_BoneStagSkullA_Prefab          | 940 | OBJ_Wood_Statue_Crow_Prefab |
 | 141 | OBJ_BoneStagSkullB_Prefab          |   |   |
 | 142 | OBJ_BoneStagSkullC_Prefab          |   |   |
 | 227 | OBJ_CohoSalmonMount_Prefab         |   |   |
